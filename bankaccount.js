@@ -13,7 +13,7 @@ class BankAccount {
             else { this.#balance -= amount;
                  console.log(`Withdrew: ${amount}`); } }
                   get balance() { return this.#balance; } } 
-                  const account = new BankAccount("Thomas"); 
+                  const account = new BankAccount("Thomas");
                   account.deposit(1000); 
                   account.withdraw(500); 
 console.log(account.balance);
